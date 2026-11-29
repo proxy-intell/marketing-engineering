@@ -83,6 +83,23 @@
       "maker_x": "exaailabs"
     },
     {
+      "slug": "fairvalid",
+      "name": "FairValid",
+      "url": "https://fairvalid.com/",
+      "description": "Email verification and verified work-email lookup through a web workspace, API and hosted MCP, with shared monthly free credits.",
+      "category": "Lifecycle comms",
+      "interfaces": [
+        "web",
+        "api",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "docs_url": "https://fairvalid.com/en/help/mcp",
+      "mcp_url": "https://mcp.fairvalid.com/mcp",
+      "maker_x": "themaildog",
+      "added": "2026-11-29"
+    },
+    {
       "slug": "gemini-api",
       "name": "Gemini API",
       "url": "https://ai.google.dev",
