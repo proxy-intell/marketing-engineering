@@ -138,6 +138,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 - [Google SEO](#google-seo)
 - [Launching](#launching)
 - [Lifecycle comms](#lifecycle-comms)
+- [Sales prospecting](#sales-prospecting)
 - [Screenshots & browser automation](#screenshots--browser-automation)
 - [TikTok, Instagram & YouTube data](#tiktok-instagram--youtube-data)
 
@@ -184,6 +185,10 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Lifecycle comms
 
 - [Resend](https://resend.com) - Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks.
+
+## Sales prospecting
+
+- [RestoSignals](https://restosignals.com) - US restaurants and bars 1-6 months before they open, from liquor-license, food-permit and business filings, scored 0-100 with owner contact. · data
 
 ## Screenshots & browser automation
 

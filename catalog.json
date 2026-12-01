@@ -252,6 +252,27 @@
       "maker_x": "resend"
     },
     {
+      "slug": "restosignals",
+      "name": "RestoSignals",
+      "url": "https://restosignals.com",
+      "description": "US restaurants and bars 1-6 months before they open, from liquor-license, food-permit and business filings, scored 0-100 with owner contact.",
+      "category": "Sales prospecting",
+      "interfaces": [
+        "api",
+        "mcp",
+        "web"
+      ],
+      "pricing": "freemium",
+      "kind": "data",
+      "docs_url": "https://restosignals.com/docs",
+      "tags": [
+        "lead-generation",
+        "restaurants",
+        "public-records"
+      ],
+      "added": "2026-12-01"
+    },
+    {
       "slug": "scrapecreators",
       "name": "ScrapeCreators",
       "url": "https://scrapecreators.com",

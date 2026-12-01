@@ -123,6 +123,10 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 - [Resend](https://resend.com): Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks. Interfaces: api, sdk, cli, mcp. Pricing: freemium.
 
+### Sales prospecting
+
+- [RestoSignals](https://restosignals.com): US restaurants and bars 1-6 months before they open, from liquor-license, food-permit and business filings, scored 0-100 with owner contact. Interfaces: api, mcp, web. Pricing: freemium. Kind: data.
+
 ### Screenshots & browser automation
 
 - [Playwright](https://playwright.dev): Browser automation library for Chromium, Firefox and WebKit. Drives pages, takes screenshots, runs end-to-end tests. Node, Python, Java and .NET. Interfaces: sdk, cli. Pricing: open-source.
