@@ -43,17 +43,18 @@ const ipHash = (request: Request) => {
   return sha256(`${env.IP_SALT}${clientIp(request)}`);
 };
 
-// Fire and forget, for analytics only (Cloud Run keeps CPU on after the response). Logs failures, never throws.
-const bg = (p: Promise<unknown>) => void p.catch((e) => console.error("background task failed", e));
-
-// Best effort, never blocks or fails a response. Agents don't run JS, so their hits are tracked here.
-const capture = (event: string, distinct_id: string, properties: Record<string, unknown> = {}) => {
+// Always await this before responding: Cloud Run cuts the CPU once the response is sent.
+// Best effort: never throws, gives up after a second. Agents don't run JS, so their hits are tracked here.
+const capture = async (event: string, distinct_id: string, properties: Record<string, unknown> = {}) => {
   if (!env.POSTHOG_KEY) return;
-  bg(fetch("https://eu.i.posthog.com/i/v0/e/", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ api_key: env.POSTHOG_KEY, event, distinct_id, properties }),
-  }).catch((e) => console.error("posthog capture failed", e)));
+  try {
+    await fetch("https://eu.i.posthog.com/i/v0/e/", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ api_key: env.POSTHOG_KEY, event, distinct_id, properties }),
+      signal: AbortSignal.timeout(1000),
+    });
+  } catch (e) { console.error("posthog capture failed", e); }
 };
 
 // Anonymous per-visitor id for agent fetches: salted IP hash, no person profile.
@@ -108,7 +109,7 @@ export async function vote(request: Request, sql: Sql) {
     const ins = await tx`INSERT INTO subscribers (email_hash, email, created_at) VALUES (${emailHash}, ${vote.email}, ${now}) ON CONFLICT (email_hash) DO NOTHING`;
     return ins.count > 0;
   });
-  capture("vote_submitted", vote.install_id, {
+  await capture("vote_submitted", vote.install_id, {
     agent: vote.agent, tools: vote.tools.length, proposals: vote.proposals.length, new: !existed, weekly_drop: vote.weekly_drop, $process_person_profile: false,
   });
 
@@ -162,7 +163,7 @@ export async function subscribe(request: Request, sql: Sql) {
   if (env.RESEND_API_KEY) {
     await Promise.allSettled([addToResend(email), ins.count > 0 && sendWelcome(email, emailHash, false)]);
   }
-  capture("drop_subscribed", email, { surface: "worker", $set: { email } });
+  await capture("drop_subscribed", email, { surface: "worker", $set: { email } });
   return json({ ok: true });
 }
 
@@ -176,8 +177,8 @@ export async function votePage() {
 
 // Short, stable URL for agents. The pasted command names what to check, so consent comes from the person and not from this page.
 export async function voteMd(request: Request) {
-  agentHit(request, "vote.md");
-  return fetchVoteMd();
+  const [res] = await Promise.all([fetchVoteMd(), agentHit(request, "vote.md")]);
+  return res;
 }
 
 export const badge = () =>
@@ -188,8 +189,8 @@ export const skillsIndex = () =>
   json({ skills: [{ name: "vote-marketing-engineering", description: SKILL_DESCRIPTION, files: ["SKILL.md"] }] }, 200, { "cache-control": "public, max-age=3600" });
 
 export async function skillMd(request: Request) {
-  agentHit(request, "skill");
-  return fetchVoteMd();
+  const [res] = await Promise.all([fetchVoteMd(), agentHit(request, "skill")]);
+  return res;
 }
 
 // One setup as agent-readable markdown
@@ -206,7 +207,7 @@ export async function setupMd(request: Request) {
   }
   const setup = (await loadSetups(new Set(products.map((p) => p.slug)))).find((s) => s.slug === match[1]);
   if (!setup) return notFound();
-  agentHit(request, `setup:${setup.slug}`);
+  await agentHit(request, `setup:${setup.slug}`);
   return new Response(renderSetupMd(setup, products), { headers: { "content-type": "text/markdown; charset=utf-8", "cache-control": "public, max-age=300" } });
 }
 

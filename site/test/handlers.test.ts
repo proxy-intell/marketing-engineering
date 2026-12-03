@@ -118,6 +118,26 @@ test("a vote and an agent fetch each send a PostHog event", async () => {
   assert.equal(sent[1].properties.kind, "vote.md");
 });
 
+test("the response waits for PostHog, with a time limit, and survives it failing", () => quiet(async () => {
+  env.POSTHOG_KEY = "phc_test";
+  let done = 0;
+  globalThis.fetch = (async (u: string, init?: RequestInit) => {
+    if (!String(u).includes("posthog.com")) return String(u).endsWith("setups.json") ? new Response(JSON.stringify(SETUPS)) : new Response(JSON.stringify(CATALOG));
+    assert.ok(init?.signal);
+    await new Promise((r) => setTimeout(r, 20));
+    done++;
+    throw new Error("posthog down");
+  }) as typeof fetch;
+  try {
+    const subscribe = () => h.subscribe(req("/v1/subscribe", { method: "POST", body: JSON.stringify({ email: "a@b.co" }) }), sql);
+    const calls = [() => vote([{ slug: "a", usage: "daily" }]), subscribe, () => h.voteMd(req("/vote.md")), () => h.skillMd(req("/skill")), () => h.setupMd(req("/setups/ab.md"))];
+    for (const [i, call] of calls.entries()) {
+      assert.equal((await call()).status, 200);
+      assert.equal(done, i + 1);
+    }
+  } finally { env.POSTHOG_KEY = ""; }
+}));
+
 test("no PostHog key sends no events", async () => {
   let calls = 0;
   globalThis.fetch = (async () => { calls++; return new Response("# vote"); }) as typeof fetch;
