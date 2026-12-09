@@ -119,6 +119,20 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "improvado-ai-agent",
+      "name": "Improvado AI Agent",
+      "url": "https://improvado.io/products/ai-agent",
+      "description": "Chat interface that queries connected marketing data and creates charts and dashboards from plain-language prompts.",
+      "category": "Attribution & product analytics",
+      "interfaces": [
+        "web"
+      ],
+      "pricing": "freemium",
+      "docs_url": "https://improvado.io/docs-section/ai-agent",
+      "maker_x": "improvadoio",
+      "added": "2026-12-09"
+    },
+    {
       "slug": "indexnow",
       "name": "IndexNow",
       "url": "https://www.indexnow.org",
