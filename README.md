@@ -184,6 +184,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Lifecycle comms
 
 - [Resend](https://resend.com) - Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks.
+- [MAILALO](https://mailalo.com) - Web app for checking uploaded email lists, exporting classified results, and reviewing campaigns before sending.
 
 ## Screenshots & browser automation
 
