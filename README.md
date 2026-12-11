@@ -149,6 +149,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Attribution & product analytics
 
 - [PostHog](https://posthog.com) - Open-source product analytics: events, funnels, session replay, feature flags and experiments. Self-hostable or cloud. · data · used by 3
+- [Variafy](https://www.variafy.com) - Hosted MCP server for Meta, Google and Amazon Ads, GA4 and Search Console that matches CRM payments to ads; Meta changes run after a confirmed preview. · data
 
 ## Billing, credits & paywalls
 

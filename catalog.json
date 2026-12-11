@@ -308,6 +308,31 @@
       ],
       "added": "2026-11-24",
       "maker_x": "stripe"
+    },
+    {
+      "slug": "variafy",
+      "name": "Variafy",
+      "url": "https://www.variafy.com",
+      "description": "Hosted MCP server for Meta, Google and Amazon Ads, GA4 and Search Console that matches CRM payments to ads; Meta changes run after a confirmed preview.",
+      "category": "Attribution & product analytics",
+      "interfaces": [
+        "mcp",
+        "web",
+        "plugin"
+      ],
+      "pricing": "freemium",
+      "kind": "data",
+      "docs_url": "https://www.variafy.com/help",
+      "mcp_url": "https://www.variafy.com/mcp",
+      "llms_txt": "https://www.variafy.com/llms.txt",
+      "tags": [
+        "meta-ads",
+        "google-ads",
+        "attribution",
+        "crm"
+      ],
+      "added": "2026-12-07",
+      "maker_x": "variafy"
     }
   ]
 }
