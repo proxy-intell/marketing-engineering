@@ -167,6 +167,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Competitor & market research
 
 - [Exa](https://exa.ai) - Web search API built for AI agents. Semantic search over the web, with page contents and structured results returned. · data
+- [Lead Scorer](https://lead-scorer.com/) - MCP server and web workspace for monitoring posts and comments, scheduling approved LinkedIn content, scoring leads and tracking sales opportunities.
 
 ## Creative strategy
 
