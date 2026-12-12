@@ -134,6 +134,22 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "lead-scorer",
+      "name": "Lead Scorer",
+      "url": "https://lead-scorer.com/",
+      "description": "MCP server and web workspace for monitoring posts and comments, scheduling approved LinkedIn content, scoring leads and tracking sales opportunities.",
+      "category": "Competitor & market research",
+      "interfaces": [
+        "mcp",
+        "web"
+      ],
+      "pricing": "freemium",
+      "docs_url": "https://lead-scorer.com/docs/mcp",
+      "mcp_url": "https://mcp.lead-scorer.com/mcp",
+      "maker_x": "miljan_sto",
+      "added": "2026-12-12"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",
