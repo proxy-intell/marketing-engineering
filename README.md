@@ -176,6 +176,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Google SEO
 
 - [Google Search Console](https://search.google.com/search-console) - Reports on your site's clicks, impressions, queries and indexing status in Google Search, with URL inspection and indexing requests. · data
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Claude Code plugin for technical SEO audits, internal link checks, structured data and content briefs. · plugin for Claude Code · `In Claude Code run /plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer, then /plugin install akii-seo-ai-search-optimizer@akii in a separate prompt.`
 
 ## Launching
 

@@ -3,6 +3,24 @@
   "version": 1,
   "products": [
     {
+      "slug": "akii-seo-ai-search-optimizer",
+      "name": "Akii SEO & AI Search Optimizer",
+      "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "description": "Claude Code plugin for technical SEO audits, internal link checks, structured data and content briefs.",
+      "category": "Google SEO",
+      "interfaces": [
+        "plugin"
+      ],
+      "pricing": "open-source",
+      "kind": "plugin",
+      "install": "In Claude Code run /plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer, then /plugin install akii-seo-ai-search-optimizer@akii in a separate prompt.",
+      "agents": [
+        "claude-code"
+      ],
+      "docs_url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer#readme",
+      "added": "2026-12-02"
+    },
+    {
       "slug": "autumn",
       "name": "Autumn",
       "url": "https://useautumn.com",
