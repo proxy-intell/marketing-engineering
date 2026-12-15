@@ -134,6 +134,29 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "mimikflow",
+      "name": "MimikFlow",
+      "url": "https://mimikflow.com",
+      "description": "AI SDR that finds leads with dated buying signals, follows up on LinkedIn, email and WhatsApp, and books meetings. Remote MCP server with OAuth.",
+      "category": "Outbound prospecting",
+      "interfaces": [
+        "mcp",
+        "web",
+        "plugin"
+      ],
+      "pricing": "paid",
+      "docs_url": "https://mimikflow.com/features/mcp",
+      "mcp_url": "https://mimikflow.com/api/mcp",
+      "llms_txt": "https://mimikflow.com/llms.txt",
+      "tags": [
+        "sales",
+        "lead-generation",
+        "outbound",
+        "ai-sdr"
+      ],
+      "added": "2026-12-04"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",

@@ -123,6 +123,10 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 - [Resend](https://resend.com): Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks. Interfaces: api, sdk, cli, mcp. Pricing: freemium.
 
+### Outbound prospecting
+
+- [MimikFlow](https://mimikflow.com): AI SDR that finds leads with dated buying signals, follows up on LinkedIn, email and WhatsApp, and books meetings. Remote MCP server with OAuth. Interfaces: mcp, web, plugin. Pricing: paid. MCP: https://mimikflow.com/api/mcp.
+
 ### Screenshots & browser automation
 
 - [Playwright](https://playwright.dev): Browser automation library for Chromium, Firefox and WebKit. Drives pages, takes screenshots, runs end-to-end tests. Node, Python, Java and .NET. Interfaces: sdk, cli. Pricing: open-source.

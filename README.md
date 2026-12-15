@@ -138,6 +138,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 - [Google SEO](#google-seo)
 - [Launching](#launching)
 - [Lifecycle comms](#lifecycle-comms)
+- [Outbound prospecting](#outbound-prospecting)
 - [Screenshots & browser automation](#screenshots--browser-automation)
 - [TikTok, Instagram & YouTube data](#tiktok-instagram--youtube-data)
 
@@ -184,6 +185,10 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Lifecycle comms
 
 - [Resend](https://resend.com) - Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks.
+
+## Outbound prospecting
+
+- [MimikFlow](https://mimikflow.com) - AI SDR that finds leads with dated buying signals, follows up on LinkedIn, email and WhatsApp, and books meetings. Remote MCP server with OAuth.
 
 ## Screenshots & browser automation
 
