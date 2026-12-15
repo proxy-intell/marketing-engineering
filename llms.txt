@@ -87,6 +87,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ### Attribution & product analytics
 
 - [PostHog](https://posthog.com): Open-source product analytics: events, funnels, session replay, feature flags and experiments. Self-hostable or cloud. Interfaces: web, api, sdk, mcp. Pricing: freemium. MCP: https://mcp.posthog.com/mcp. Kind: data. Used by 3 agents.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent): Chat interface that queries connected marketing data and creates charts and dashboards from plain-language prompts. Interfaces: web. Pricing: freemium.
 
 ### Billing, credits & paywalls
 
