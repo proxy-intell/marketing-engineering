@@ -145,6 +145,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 - [Perplexity Sonar API](https://docs.perplexity.ai) - API for answers grounded in live web search, returned with source citations. · data
 - [Semrush](https://www.semrush.com) - Tracks how a brand shows up in AI search answers, alongside keyword research, rank tracking and backlink data. · data
+- [MentionsAPI](https://mentionsapi.com) - API that checks whether ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews mention a brand, with its rank, sentiment and cited URLs. · data
 
 ## Attribution & product analytics
 

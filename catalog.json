@@ -134,6 +134,27 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "mentionsapi",
+      "name": "MentionsAPI",
+      "url": "https://mentionsapi.com",
+      "description": "API that checks whether ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews mention a brand, with its rank, sentiment and cited URLs.",
+      "category": "AI search visibility (AEO)",
+      "interfaces": [
+        "api",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "kind": "data",
+      "docs_url": "https://mentionsapi.com/docs/quickstart",
+      "mcp_url": "https://api.mentionsapi.com/mcp",
+      "llms_txt": "https://mentionsapi.com/llms.txt",
+      "tags": [
+        "aeo",
+        "brand-monitoring"
+      ],
+      "added": "2026-12-18"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",
