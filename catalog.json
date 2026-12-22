@@ -288,6 +288,26 @@
       "maker_x": "semrush"
     },
     {
+      "slug": "spokesx",
+      "name": "SpokesX",
+      "url": "https://www.spokesx.com",
+      "description": "Web workspace for brand profiles, reusable AI spokesperson actors, script and prompt video generation, pre-publish review, and local MP4 export.",
+      "category": "Creative strategy",
+      "interfaces": [
+        "web"
+      ],
+      "pricing": "paid",
+      "docs_url": "https://www.spokesx.com/docs",
+      "llms_txt": "https://www.spokesx.com/llms.txt",
+      "tags": [
+        "video",
+        "spokesperson",
+        "creative",
+        "short-form"
+      ],
+      "added": "2026-12-17"
+    },
+    {
       "slug": "stripe",
       "name": "Stripe",
       "url": "https://stripe.com",

@@ -110,6 +110,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 - [Proxy](https://useproxy.dev): MCP server for the Meta, Google, LinkedIn and TikTok (EU) ad libraries, with video and image analysis of ads. Interfaces: mcp, cli, plugin. Pricing: freemium. MCP: https://mcp.useproxy.dev/mcp?ref=marketing-engineering. Kind: data. Used by 3 agents.
 - [Gemini API](https://ai.google.dev): Google's model API. Accepts text, image, audio and video input, so it can transcribe and describe video ads. Interfaces: api, sdk. Pricing: freemium.
+- [SpokesX](https://www.spokesx.com): Web workspace for brand profiles, reusable AI spokesperson actors, script and prompt video generation, pre-publish review, and local MP4 export. Interfaces: web. Pricing: paid.
 
 ### Google SEO
 
