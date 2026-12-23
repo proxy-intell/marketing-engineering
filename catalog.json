@@ -134,6 +134,19 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "mailalo",
+      "name": "MAILALO",
+      "url": "https://mailalo.com",
+      "description": "Web app for checking uploaded email lists, exporting classified results, and reviewing campaigns before sending.",
+      "category": "Lifecycle comms",
+      "interfaces": [
+        "web"
+      ],
+      "pricing": "paid",
+      "docs_url": "https://mailalo.com/docs",
+      "added": "2026-11-30"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",
