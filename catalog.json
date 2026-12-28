@@ -119,6 +119,29 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "grades-com-ai-reputation",
+      "name": "Grades.com AI Reputation",
+      "url": "https://www.grades.com/product/ai-reputation",
+      "description": "Shows what ChatGPT, Gemini, Perplexity and Claude say about a business, tracks an AI sentiment score and lists the review sites those answers cite.",
+      "category": "AI search visibility (AEO)",
+      "interfaces": [
+        "web",
+        "mcp",
+        "api"
+      ],
+      "pricing": "paid",
+      "kind": "tool",
+      "tags": [
+        "aeo",
+        "brand-monitoring",
+        "reviews"
+      ],
+      "docs_url": "https://www.grades.com/developers/mcp",
+      "mcp_url": "https://mcp.grades.com/mcp",
+      "llms_txt": "https://www.grades.com/llms.txt",
+      "added": "2026-12-28"
+    },
+    {
       "slug": "indexnow",
       "name": "IndexNow",
       "url": "https://www.indexnow.org",
