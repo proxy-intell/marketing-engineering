@@ -172,6 +172,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 - [Proxy](https://useproxy.dev) - MCP server for the Meta, Google, LinkedIn and TikTok (EU) ad libraries, with video and image analysis of ads. · data · used by 3
 - [Gemini API](https://ai.google.dev) - Google's model API. Accepts text, image, audio and video input, so it can transcribe and describe video ads.
+- [NENE Video](https://nene.video) - Remote Streamable HTTP MCP server and browser studio for planning 60fps HTML-to-MP4 launch videos, motion graphics, and animated charts.
 
 ## Google SEO
 
