@@ -134,6 +134,27 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "nene-video",
+      "name": "NENE Video",
+      "url": "https://nene.video",
+      "description": "Remote Streamable HTTP MCP server and browser studio for planning 60fps HTML-to-MP4 launch videos, motion graphics, and animated charts.",
+      "category": "Creative strategy",
+      "interfaces": [
+        "mcp",
+        "web"
+      ],
+      "pricing": "freemium",
+      "docs_url": "https://nene.video/claude-motion",
+      "mcp_url": "https://mcp.nene.video/mcp",
+      "tags": [
+        "video",
+        "motion-graphics",
+        "mcp"
+      ],
+      "added": "2026-12-29",
+      "llms_txt": "https://nene.video/llms.txt"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",
