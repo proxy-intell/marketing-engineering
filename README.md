@@ -167,6 +167,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Competitor & market research
 
 - [Exa](https://exa.ai) - Web search API built for AI agents. Semantic search over the web, with page contents and structured results returned. · data · used by 17
+- [Vaneform](https://vaneform.com/) - Compare estimated monthly visits, traffic sources and top countries for competitor websites through the web app, API or MCP. · data
 
 ## Creative strategy
 
