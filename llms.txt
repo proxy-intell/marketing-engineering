@@ -105,6 +105,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ### Competitor & market research
 
 - [Exa](https://exa.ai): Web search API built for AI agents. Semantic search over the web, with page contents and structured results returned. Interfaces: api, sdk, mcp. Pricing: freemium. MCP: https://mcp.exa.ai/mcp. Kind: data. Used by 17 agents.
+- [Vaneform](https://vaneform.com/): Compare estimated monthly visits, traffic sources and top countries for competitor websites through the web app, API or MCP. Interfaces: web, api, mcp. Pricing: freemium. MCP: https://vaneform.com/guides/website-traffic-mcp. Kind: data.
 
 ### Creative strategy
 

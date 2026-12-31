@@ -308,6 +308,24 @@
       ],
       "added": "2026-11-24",
       "maker_x": "stripe"
+    },
+    {
+      "slug": "vaneform",
+      "name": "Vaneform",
+      "url": "https://vaneform.com/",
+      "description": "Compare estimated monthly visits, traffic sources and top countries for competitor websites through the web app, API or MCP.",
+      "category": "Competitor & market research",
+      "interfaces": [
+        "web",
+        "api",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "kind": "data",
+      "docs_url": "https://vaneform.com/docs/api",
+      "mcp_url": "https://vaneform.com/guides/website-traffic-mcp",
+      "llms_txt": "https://vaneform.com/llms.txt",
+      "added": "2027-01-01"
     }
   ]
 }
