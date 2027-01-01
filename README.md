@@ -138,6 +138,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 - [Google SEO](#google-seo)
 - [Launching](#launching)
 - [Lifecycle comms](#lifecycle-comms)
+- [LinkedIn & email outreach](#linkedin--email-outreach)
 - [Screenshots & browser automation](#screenshots--browser-automation)
 - [TikTok, Instagram & YouTube data](#tiktok-instagram--youtube-data)
 
@@ -184,6 +185,10 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Lifecycle comms
 
 - [Resend](https://resend.com) - Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks.
+
+## LinkedIn & email outreach
+
+- [LinkedCamp](https://www.linkedcamp.com) - Web app and hosted MCP server for LinkedIn and email outreach campaigns, lead lists, unified inbox replies and client reports.
 
 ## Screenshots & browser automation
 

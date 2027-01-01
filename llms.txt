@@ -123,6 +123,10 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 - [Resend](https://resend.com): Email API for transactional and marketing email. React templates, contacts, broadcasts and webhooks. Interfaces: api, sdk, cli, mcp. Pricing: freemium.
 
+### LinkedIn & email outreach
+
+- [LinkedCamp](https://www.linkedcamp.com): Web app and hosted MCP server for LinkedIn and email outreach campaigns, lead lists, unified inbox replies and client reports. Interfaces: web, mcp. Pricing: paid. MCP: https://mcp.linkedcamp.com/mcp.
+
 ### Screenshots & browser automation
 
 - [Playwright](https://playwright.dev): Browser automation library for Chromium, Firefox and WebKit. Drives pages, takes screenshots, runs end-to-end tests. Node, Python, Java and .NET. Interfaces: sdk, cli. Pricing: open-source. Used by 17 agents.

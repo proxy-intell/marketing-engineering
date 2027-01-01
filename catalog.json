@@ -134,6 +134,23 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "linkedcamp",
+      "name": "LinkedCamp",
+      "url": "https://www.linkedcamp.com",
+      "description": "Web app and hosted MCP server for LinkedIn and email outreach campaigns, lead lists, unified inbox replies and client reports.",
+      "category": "LinkedIn & email outreach",
+      "interfaces": [
+        "web",
+        "mcp"
+      ],
+      "pricing": "paid",
+      "docs_url": "https://docs.linkedcamp.com/mcp/overview",
+      "mcp_url": "https://mcp.linkedcamp.com/mcp",
+      "llms_txt": "https://www.linkedcamp.com/llms.txt",
+      "maker_x": "thearslannasir",
+      "added": "2026-12-30"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",
