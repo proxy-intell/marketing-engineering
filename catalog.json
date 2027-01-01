@@ -134,6 +134,27 @@
       "added": "2026-11-24"
     },
     {
+      "slug": "leadsets",
+      "name": "Leadsets",
+      "url": "https://www.leadsets.ai",
+      "description": "B2B data API and MCP server for searching people and companies, enriching records, and verifying work emails.",
+      "category": "Competitor & market research",
+      "interfaces": [
+        "api",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "kind": "data",
+      "docs_url": "https://www.leadsets.ai/docs/mcp",
+      "mcp_url": "https://mcp.leadsets.ai",
+      "tags": [
+        "b2b-data",
+        "lead-generation",
+        "enrichment"
+      ],
+      "added": "2027-01-01"
+    },
+    {
       "slug": "perplexity-sonar-api",
       "name": "Perplexity Sonar API",
       "url": "https://docs.perplexity.ai",

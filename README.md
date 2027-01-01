@@ -167,6 +167,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 ## Competitor & market research
 
 - [Exa](https://exa.ai) - Web search API built for AI agents. Semantic search over the web, with page contents and structured results returned. · data · used by 17
+- [Leadsets](https://www.leadsets.ai) - B2B data API and MCP server for searching people and companies, enriching records, and verifying work emails. · data
 
 ## Creative strategy
 
